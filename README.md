@@ -1,6 +1,6 @@
 # Quantum Code Reviewer
 
-![Quantum RAG Assistant Dashboard](https://capsule-render.vercel.app/api?type=checkered&height=300&color=gradient&section=header&reversal=false&text=Quantum+RAG+Assistant&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
+![Quantum RAG Assistant Dashboard](https://capsule-render.vercel.app/api?type=soft&height=300&color=gradient&section=header&reversal=false&text=Quantum+Code+Reviewer&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
 
 <div align="center">
   <img src="https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js" alt="Next.js 15" />
